@@ -1,6 +1,9 @@
-[README.md](https://github.com/user-attachments/files/30505104/README.md)
-<h1 align="center">Hey there, I'm Muhammad Azan Ali 👋</h1>
-<h3 align="center">Full-Stack Developer | Student & Builder 🚀</h3>
+[README (1).md](https://github.com/user-attachments/files/30505491/README.1.md)
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:06b6d4&height=200&section=header&text=Muhammad%20Azan%20Ali&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Student%20%26%20Builder&descAlignY=58&descColor=ffffff" width="100%"/>
+
+</div>
 
 <br/>
 
@@ -163,12 +166,18 @@ An improved iteration of the dental care platform, refining the booking flow and
   <a href="https://github.com/EXOTICAZAN">
     <img src="https://img.shields.io/badge/GitHub-EXOTICAZAN-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
+  &nbsp;
+  <a href="https://www.instagram.com/itz_azanalikhadim">
+    <img src="https://img.shields.io/badge/Instagram-itz__azanalikhadim-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
 </p>
 
 <br/>
 
 ---
 
-<p align="center">
-  <i>"Build something every week. Ship. Learn. Repeat." 🚀</i>
-</p>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,100:7c3aed&height=120&section=footer" width="100%"/>
+
+</div>
